@@ -4,7 +4,7 @@ const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
 const pool = require("./config/database");
-
+const path = require("path");
 const authRoutes = require("./routes/auth");
 
 const app = express();
@@ -16,7 +16,7 @@ app.use(cors({
 }));
 
 app.use(express.json());
-
+app.use(express.static(path.join(__dirname, "..")));
 app.get("/api/health", async (req, res) => {
     try {
         await pool.query("SELECT 1");
