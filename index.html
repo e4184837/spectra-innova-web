@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spectra Innova | Tecnología para el cuidado de tu vehículo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--navy:#0b2447;--navy2:#143a6e;--orange:#ff7a1a;--orange-d:#c9540a;--bg:#fff;--bg2:#eef1f5;--card:#fff;--text:#1b2433;--muted:#566174;--line:#d8dee8;--hero-bg:#0b2447;--hero-text:#fff;--hero-muted:#c3d0e6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1424;--bg2:#101d33;--card:#14243d;--text:#e8eef8;--muted:#a3b1c8;--line:#27395a;--hero-bg:#07101f;--orange-d:#ff9a4d}}
+:root[data-theme="dark"]{--bg:#0a1424;--bg2:#101d33;--card:#14243d;--text:#e8eef8;--muted:#a3b1c8;--line:#27395a;--hero-bg:#07101f;--orange-d:#ff9a4d}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,system-ui,sans-serif;line-height:1.12;margin:0 0 .6em;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.5rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.alt{background:var(--bg2)}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 1rem Figtree,sans-serif;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.b1{background:var(--orange);color:#1a0d00}.b1:hover{background:#ff8f3c}
+.b2{border-color:currentColor;background:transparent;color:inherit}
+.b3{background:#25d366;color:#04210f}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hero-bg);color:var(--hero-text)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero-bg);z-index:30}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font:800 1.2rem 'Bricolage Grotesque',sans-serif;text-decoration:none}
+.nav nav{display:flex;gap:22px;font-size:.95rem}
+.nav nav a{text-decoration:none;color:var(--hero-muted)}.nav nav a:hover{color:#fff}
+@media(max-width:820px){.nav nav{display:none}}
+.hero{background:var(--hero-bg);color:var(--hero-text);padding:56px 0 72px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.8rem);font-weight:800}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){color:var(--orange)}
+.hero .sub{color:var(--hero-muted);font-size:1.12rem}
+.ben{list-style:none;padding:0;margin:22px 0 26px;display:grid;gap:10px}
+.ben li{display:flex;gap:12px;color:var(--hero-muted);font-size:.98rem}
+.ben li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:50%;background:var(--orange)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.app-link{display:inline-flex;align-items:center;gap:10px;color:var(--hero-text);text-decoration:none;border:1px solid #3a5280;border-radius:10px;padding:8px 14px;font-size:.92rem}
+.app-link b{color:var(--orange)}
+.panel{background:#112c56;border:1px solid #2a4577;border-radius:20px;padding:22px;color:#fff}
+.gauge{width:100%;max-width:340px;display:block;margin:0 auto 6px}
+.needle{transform-origin:150px 150px;animation:sweep 2.6s cubic-bezier(.3,1.4,.5,1) .3s both}
+@keyframes sweep{from{transform:rotate(-80deg)}to{transform:rotate(18deg)}}
+.panel form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.panel label{font-size:.8rem;color:#c3d0e6;display:grid;gap:4px}
+.panel input,.panel select{width:100%;padding:10px;border-radius:8px;border:1px solid #3a5280;background:#0b1f3f;color:#fff;font:inherit}
+.panel .btn{grid-column:1/-1}
+#res{margin:12px 0 0;font-size:.9rem;color:#ffd7b3;min-height:2.6em}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.g3,.g2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.ico svg{width:26px;height:26px;stroke:var(--orange);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin:0 0 .6em;font-size:.98rem}
+.card ul{margin:.4em 0 0;padding-left:1.1em;color:var(--muted);font-size:.95rem}
+.trust{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:28px}
+@media(max-width:900px){.trust{grid-template-columns:1fr 1fr}}
+.trust div{border-left:4px solid var(--orange);padding:6px 0 6px 14px;font-weight:500;font-size:.95rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:780px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;position:relative}
+.step svg{width:100%;height:90px;margin-bottom:12px}
+.step::before{counter-increment:s;content:"Paso " counter(s);display:inline-block;background:var(--orange);color:#1a0d00;font-weight:700;font-size:.82rem;padding:3px 10px;border-radius:20px;margin-bottom:10px}
+.demo{border:2px dashed var(--orange);border-radius:14px;padding:22px}
+.demo-tag{display:inline-block;background:var(--orange);color:#1a0d00;font-weight:700;font-size:.78rem;padding:2px 10px;border-radius:20px;margin-bottom:10px}
+.demo blockquote{margin:0 0 10px;font-size:1.08rem}
+.demo cite{color:var(--muted);font-size:.92rem}
+.note{color:var(--muted);font-size:.92rem}
+.plan h3{display:flex;align-items:center;gap:10px}
+.plan .price{display:inline-block;margin-top:8px;font-size:.88rem;color:var(--orange-d);font-weight:600}
+.center{text-align:center}.center p{margin-inline:auto}
+.trans{background:var(--card);border-left:6px solid var(--orange);border-radius:10px;padding:24px 26px}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:.95rem}
+.links a{color:var(--orange-d);font-weight:600}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:12px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--orange);font-size:1.4rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 20px;color:var(--muted)}
+.final{background:var(--hero-bg);color:var(--hero-text);text-align:center}
+.final p{color:var(--hero-muted);margin-inline:auto}
+.final .cta-row{justify-content:center;margin-top:24px}
+footer{background:var(--hero-bg);color:var(--hero-muted);padding:24px 0;font-size:.88rem;border-top:1px solid #1f3560}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="wrap">
+<a class="logo" href="#inicio" aria-label="Spectra Innova, inicio">
+<img src="data:image/png;base64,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" width="40" height="38" alt="" style="display:block">
+Spectra Innova</a>
+<nav aria-label="Principal"><a href="#beneficios">Beneficios</a><a href="#servicios">Servicios</a><a href="#como">Cómo funciona</a><a href="#acceso">Acceso</a><a href="#faq">Preguntas</a></nav>
+<a class="btn b1" href="#consulta" style="padding:9px 16px">Consultar mi vehículo</a>
+</div></header>
+
+<main id="inicio">
+<div class="hero"><div class="wrap">
+<div>
+<h1><span>Conoce mejor tu vehículo.</span><span>Elige el combustible adecuado.</span><span>Conduce con inteligencia.</span></h1>
+<p class="sub">Descubre el octanaje recomendado para tu vehículo, encuentra productos automotrices compatibles y localiza estaciones de gasolina en toda la República Dominicana desde una sola plataforma.</p>
+<ul class="ben">
+<li>Consulta el octanaje recomendado según la marca, modelo, año y motor de tu vehículo.</li>
+<li>Encuentra productos y piezas automotrices compatibles con tu automóvil.</li>
+<li>Localiza estaciones de gasolina, consulta sus servicios y compara información disponible.</li>
+</ul>
+<div class="cta-row"><a class="btn b1" href="#consulta">Consultar mi vehículo</a><a class="btn b2" href="#servicios">Explorar nuestros servicios</a></div>
+<a class="app-link" href="#app"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ff7a1a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span><b>Aplicación móvil</b> de Spectra Innova para Android</span></a>
+</div>
+
+<div class="panel" id="consulta">
+<svg class="gauge" viewBox="0 0 300 190" role="img" aria-label="Medidor de octanaje">
+<path d="M30 160A120 120 0 0 1 270 160" fill="none" stroke="#2a4577" stroke-width="16" stroke-linecap="round"/>
+<path d="M30 160A120 120 0 0 1 190 48" fill="none" stroke="#ff7a1a" stroke-width="16" stroke-linecap="round"/>
+<g stroke="#8fa6cc" stroke-width="2"><path d="M44 118l12 5M72 76l9 9M118 48l4 12M180 44l-2 12M228 66l-8 9M262 112l-13 4"/></g>
+<g class="needle"><path d="M150 150L150 62" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+<circle cx="150" cy="150" r="10" fill="#ff7a1a"/>
+<text x="150" y="185" text-anchor="middle" fill="#c3d0e6" font-size="14" font-family="Figtree,sans-serif">Octanaje según el fabricante</text>
+</svg>
+<form id="f" novalidate>
+<label>Marca<input name="marca" required placeholder="Ej.: Toyota"></label>
+<label>Modelo<input name="modelo" required placeholder="Ej.: Corolla"></label>
+<label>Año<input name="anio" required inputmode="numeric" maxlength="4" placeholder="Ej.: 2018"></label>
+<label>Motor<input name="motor" required placeholder="Ej.: 1.8 L"></label>
+<button class="btn b1" type="submit">Consultar octanaje</button>
+</form>
+<p id="res" role="status" aria-live="polite"></p>
+</div>
+</div></div>
+
+<section class="alt" id="confianza"><div class="wrap">
+<h2>Una iniciativa tecnológica para el conductor dominicano</h2>
+<p>Spectra Innova nace para mejorar la manera en que los conductores consultan información sobre combustibles y mantenimiento automotriz, con datos organizados y claros en un solo lugar.</p>
+<div class="trust">
+<div>Plataforma enfocada en información automotriz</div>
+<div>Consultas basadas en las especificaciones de cada vehículo</div>
+<div>Información organizada sobre productos y combustibles</div>
+<div>Localización de estaciones de gasolina</div>
+<div>Integración entre página web y aplicación móvil</div>
+</div></div></section>
+
+<section id="beneficios"><div class="wrap">
+<h2>Beneficios para los usuarios</h2>
+<div class="grid g3">
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 15l2-6a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 6v4h-3v-2H6v2H3z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg></div><h3>Mayor conocimiento sobre tu vehículo</h3><p>Ayudamos al conductor a identificar el combustible recomendado por el fabricante y a comprender las especificaciones de su motor.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h2l2 11h10l2-8H7"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg></div><h3>Compras automotrices más informadas</h3><p>Facilitamos la búsqueda de productos, piezas y componentes compatibles con las características del vehículo.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Encuentra estaciones de gasolina</h3><p>Consulta estaciones en diferentes zonas del país, conoce sus ubicaciones y revisa los precios y servicios reportados.</p></article>
+</div></div></section>
+
+<section class="alt" id="servicios"><div class="wrap">
+<h2>Servicios y características de la plataforma</h2>
+<div class="grid g3">
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18a8 8 0 0 1 16 0M12 18l4-6"/></svg></div><h3>Consulta de octanaje</h3><p>Introduce marca, modelo, año y tipo de motor para ver el octanaje recomendado según las especificaciones del fabricante.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Catálogo de productos automotrices</h3><ul><li>Aceites y lubricantes</li><li>Filtros de aire, aceite y combustible</li><li>Bujías</li><li>Aditivos para combustibles</li><li>Piezas y componentes del motor</li><li>Otros productos de mantenimiento</li></ul><p style="margin-top:10px">Cada producto incluye fotografía, descripción, marca, características, precio (cuando esté disponible) y compatibilidad.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><path d="M9 10h6"/></svg></div><h3>Localizador de gasolineras</h3><p>Mapa interactivo para encontrar estaciones por provincia, municipio o ubicación. Muestra nombre, dirección, combustibles, servicios, precios reportados y fecha de actualización, cuando estén disponibles.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 11h8M8 15h6"/></svg></div><h3>Consejos automotrices</h3><p>Artículos y recomendaciones sobre octanaje, combustibles, mantenimiento preventivo, cuidado del motor y uso adecuado de productos.</p></article>
+<article class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Registro de vehículos</h3><p>Crea tu perfil y registra uno o varios vehículos para recibir información relacionada con sus características.</p></article>
+<article class="card" id="app"><div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Aplicación móvil</h3><p>La aplicación de Spectra Innova extiende la página web con acceso a consultas de vehículos, octanajes, productos y estaciones de gasolina, usando tu misma cuenta.</p></article>
+</div></div></section>
+
+<section id="como"><div class="wrap">
+<h2>Cómo funciona</h2>
+<div class="steps">
+<div class="step"><svg viewBox="0 0 200 90" aria-hidden="true"><rect x="10" y="10" width="110" height="70" rx="8" fill="none" stroke="#ff7a1a" stroke-width="3"/><path d="M25 35h80M25 50h55M25 65h40" stroke="var(--muted)" stroke-width="3" stroke-linecap="round"/><path d="M130 62l14-26h30l8 26z" fill="var(--navy2)"/><circle cx="144" cy="66" r="6" fill="#ff7a1a"/><circle cx="172" cy="66" r="6" fill="#ff7a1a"/></svg><h3>Registra tu vehículo</h3><p>Introduce la marca, modelo, año y características del motor.</p></div>
+<div class="step"><svg viewBox="0 0 200 90" aria-hidden="true"><ellipse cx="60" cy="22" rx="40" ry="12" fill="none" stroke="var(--navy2)" stroke-width="3"/><path d="M20 22v40c0 7 18 12 40 12s40-5 40-12V22" fill="none" stroke="var(--navy2)" stroke-width="3"/><path d="M110 45h30" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"/><path d="M134 38l8 7-8 7" fill="none" stroke="#ff7a1a" stroke-width="4"/><rect x="148" y="25" width="40" height="40" rx="6" fill="#ff7a1a"/></svg><h3>Consulta la información</h3><p>El sistema usa su base de datos para mostrar el octanaje recomendado, información técnica y productos compatibles.</p></div>
+<div class="step"><svg viewBox="0 0 200 90" aria-hidden="true"><path d="M100 82s32-26 32-48a32 32 0 0 0-64 0c0 22 32 48 32 48z" fill="none" stroke="#ff7a1a" stroke-width="3"/><circle cx="100" cy="34" r="10" fill="var(--navy2)"/><rect x="20" y="30" width="30" height="40" rx="4" fill="none" stroke="var(--muted)" stroke-width="3"/><rect x="150" y="30" width="30" height="40" rx="4" fill="none" stroke="var(--muted)" stroke-width="3"/></svg><h3>Encuentra lo que necesitas</h3><p>Consulta estaciones cercanas, revisa la información disponible y explora el catálogo de productos.</p></div>
+</div></div></section>
+
+<section class="alt" id="testimonios"><div class="wrap">
+<h2>Opiniones de usuarios</h2>
+<p class="note">Los siguientes testimonios son demostrativos y deben sustituirse por opiniones reales de usuarios.</p>
+<div class="grid g2">
+<div class="demo"><span class="demo-tag">Ejemplo demostrativo</span><blockquote>“Me gustaría tener toda la información de mi vehículo en un solo lugar. Una plataforma así facilitaría mucho las decisiones sobre combustible y mantenimiento.”</blockquote><cite>— Usuario de ejemplo</cite></div>
+<div class="demo"><span class="demo-tag">Ejemplo demostrativo</span><blockquote>“Es una propuesta interesante porque permite encontrar información automotriz sin tener que consultar diferentes páginas.”</blockquote><cite>— Usuario de ejemplo</cite></div>
+</div></div></section>
+
+<section id="acceso"><div class="wrap">
+<h2>Oferta y acceso a los servicios</h2>
+<div class="grid g3 plan">
+<article class="card"><h3>Acceso informativo</h3><ul><li>Consulta de información sobre vehículos</li><li>Orientación sobre octanajes</li><li>Consejos automotrices</li></ul></article>
+<article class="card"><h3>Acceso a productos</h3><ul><li>Catálogo de productos y piezas</li><li>Información sobre compatibilidad</li><li>Consulta de precios y disponibilidad</li></ul></article>
+<article class="card"><h3>Acceso a estaciones</h3><ul><li>Localización de gasolineras</li><li>Consulta de combustibles disponibles</li><li>Precios y servicios reportados</li></ul></article>
+</div>
+<p class="note" style="margin-top:18px">Los precios de productos y servicios se mostrarán cuando estén definidos y disponibles.</p>
+<div class="cta-row"><a class="btn b1" href="#consulta">Comenzar ahora</a><a class="btn b2" href="#servicios">Conocer nuestros servicios</a></div>
+</div></section>
+
+<section class="alt" id="garantia"><div class="wrap">
+<h2>Garantía y transparencia</h2>
+<div class="trans"><p style="margin:0">En Spectra Innova trabajamos para ofrecer información organizada y útil para los conductores. Las recomendaciones de octanaje se basan en las especificaciones técnicas disponibles del fabricante. Los precios, disponibilidades y datos de las estaciones pueden variar y deben verificarse con cada establecimiento.</p></div>
+<div class="links"><a href="#">Política de privacidad</a><a href="#">Términos y condiciones</a><a href="#">Política de uso de la información</a><a href="#">Condiciones de compra y devoluciones</a></div>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Cómo puedo saber qué octanaje necesita mi vehículo?</summary><p>Solo tienes que registrar la marca, modelo, año y motor. La plataforma buscará las especificaciones correspondientes y mostrará la recomendación disponible.</p></details>
+<details><summary>¿Spectra Innova recomienda productos para cualquier vehículo?</summary><p>La plataforma permitirá consultar productos según su compatibilidad con las características del vehículo registrado. La información dependerá de los datos técnicos disponibles.</p></details>
+<details><summary>¿Puedo encontrar gasolineras en mi provincia?</summary><p>Sí. El localizador permitirá consultar estaciones en diferentes provincias y municipios de la República Dominicana.</p></details>
+<details><summary>¿Los precios de las gasolineras están actualizados?</summary><p>Se mostrarán los precios disponibles junto con su fecha de actualización. La disponibilidad y exactitud dependerán de las fuentes de información y los reportes recibidos.</p></details>
+<details><summary>¿La página web y la aplicación comparten información?</summary><p>Sí. Ambas estarán conectadas a una base de datos centralizada para que puedas acceder a tus vehículos y servicios desde cualquiera de las plataformas con tu cuenta.</p></details>
+</div></section>
+
+<section class="final" id="contacto"><div class="wrap">
+<h2>Tu vehículo merece decisiones inteligentes</h2>
+<p>En Spectra Innova queremos ayudarte a conocer mejor tu vehículo, utilizar el combustible adecuado y encontrar los productos y estaciones que necesitas. Explora nuestra plataforma y descubre una nueva manera de cuidar tu automóvil.</p>
+<p style="font-weight:600;color:#fff">Conocimiento, innovación y rendimiento en cada recorrido.</p>
+<div class="cta-row"><a class="btn b1" href="#consulta">Consultar mi vehículo</a><a class="btn b2" href="#servicios">Explorar Spectra Innova</a><a class="btn b3" id="wa" href="#" target="_blank" rel="noopener">Contactar por WhatsApp</a></div>
+<p style="margin-top:26px;font-size:.95rem">Contacto: Jeramys Nadal · <a href="tel:+18295917069">829-591-7069</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© Spectra Innova · Tecnología para cada gota. República Dominicana · Contacto: Jeramys Nadal, 829-591-7069. Los datos de precios y estaciones deben verificarse con cada establecimiento.</div></footer>
+
+<script>
+// Número oficial de contacto (código de país 1, área 829).
+var WA_NUMBER="18295917069";
+var WA_MSG="Hola, me interesa conocer más sobre Spectra Innova y los servicios que ofrece. Quisiera recibir información sobre la consulta de octanajes, productos automotrices y estaciones de gasolina.";
+document.getElementById("wa").href="https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(WA_MSG);
+document.getElementById("f").addEventListener("submit",function(e){
+e.preventDefault();var d=new FormData(this),ok=true;
+["marca","modelo","anio","motor"].forEach(function(k){if(!String(d.get(k)||"").trim())ok=false});
+var r=document.getElementById("res");
+r.textContent=ok?"Recibimos los datos de tu "+d.get("marca")+" "+d.get("modelo")+" "+d.get("anio")+". La base de datos de especificaciones del fabricante se está conectando; pronto verás aquí el octanaje recomendado.":"Completa marca, modelo, año y motor para continuar.";
+});
+</script>
+</body>
+</html>
